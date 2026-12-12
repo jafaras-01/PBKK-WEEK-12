@@ -1,0 +1,7 @@
+/vendor/
+/node_modules/
+/writable/cache/*
+/writable/logs/*
+.env
+.DS_Store
+Thumbs.db
